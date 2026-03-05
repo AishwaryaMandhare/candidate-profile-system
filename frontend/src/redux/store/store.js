@@ -1,14 +1,12 @@
-import { createStore, applyMiddleware, combineReducers } from 'redux';
-import {thunk} from 'redux-thunk';
+import { configureStore } from '@reduxjs/toolkit'
 
-// Import reducers here when created
-const rootReducer = combineReducers({
-  // Add your reducers here
-  // auth: authReducer,
-  // profile: profileReducer,
-  // admin: adminReducer,
-});
+const store = configureStore({
+  reducer: {
+    // Add your slices here
+    // auth: authReducer,
+    // profile: profileReducer,
+    // admin: adminReducer,
+  },
+})
 
-const store = createStore(rootReducer, applyMiddleware(thunk));
-
-export default store;
+export default store
