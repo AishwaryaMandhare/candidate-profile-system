@@ -1,12 +1,11 @@
 import { configureStore } from '@reduxjs/toolkit'
+import authReducer from '../slices/authSlice'
 
 const store = configureStore({
   reducer: {
-    // Add your slices here
-    // auth: authReducer,
-    // profile: profileReducer,
-    // admin: adminReducer,
+    auth: authReducer,
   },
 })
 
 export default store
+
